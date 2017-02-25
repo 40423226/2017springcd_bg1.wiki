@@ -1,5 +1,6 @@
-<h2>Tiny2017_1GB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kb1BNOGpGaEN1c28/view?usp=sharing">下載</a></h2>
-<h2>Tiny2017_50MB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kX1oxYzVPVlhIM3c/view?usp=sharing">下載</a></h2>
+<h2>Tiny2017</h2>
+<p>1GB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kb1BNOGpGaEN1c28/view?usp=sharing">下載</a></p>
+<p>50MB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kX1oxYzVPVlhIM3c/view?usp=sharing">下載</a></p>
 <h2>子模組</h2>
 <p>用Bg1的名稱把https://github.com/40423226/2017springcd_bg1的倉儲加入為子模組</p>
 <pre>git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
